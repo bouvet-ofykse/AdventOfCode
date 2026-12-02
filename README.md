@@ -6,7 +6,7 @@
 ### 2026
 https://adventofcode.com/2026
 
-![](https://img.shields.io/badge/day%20[2026]%20📅-1-blue) &nbsp;&nbsp;&nbsp; ![](https://img.shields.io/badge/stars%20[2026]%20⭐-2-yellow) &nbsp;&nbsp;&nbsp; ![](https://img.shields.io/badge/days%20completed%20[2026]%20-1-red)
+![](https://img.shields.io/badge/day%20[2026]%20📅-2-blue) &nbsp;&nbsp;&nbsp; ![](https://img.shields.io/badge/stars%20[2026]%20⭐-4-yellow) &nbsp;&nbsp;&nbsp; ![](https://img.shields.io/badge/days%20completed%20[2026]%20-2-red)
 
 ### 2025
 https://adventofcode.com/2025
