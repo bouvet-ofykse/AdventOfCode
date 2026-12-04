@@ -1,6 +1,7 @@
 ﻿using AdventOfCode2026._01;
 using AdventOfCode2026._02;
 using AdventOfCode2026._03;
+using AdventOfCode2026._04;
 
 // Day 1
 // Console.WriteLine($"December 1 - Part 1: {December1_PartOne.Calculate()}");
@@ -10,4 +11,7 @@ using AdventOfCode2026._03;
 // Console.WriteLine($"December 2 - Part 2: {December2_PartTwo.CalculateRearrangedTravelDistance()}");
 // Day 3
 // Console.WriteLine($"December 3 - Part 1: {December3_PartOne.CalculateNumberOfSquares()}");
-Console.WriteLine($"December 3 - Part 2: {December3_PartTwo.CalculateNumberOfRotatedSquares()}");
+// Console.WriteLine($"December 3 - Part 2: {December3_PartTwo.CalculateNumberOfRotatedSquares()}");
+// Day 4
+Console.WriteLine($"December 4 - Part 1: {December4_PartOne.CalculateNumberOfInstructions()}");
+// Console.WriteLine($"December 4 - Part 2: {December4_PartTwo.CalculateNumberOfInstructions()}");
