@@ -3,6 +3,7 @@ using AdventOfCode2026._02;
 using AdventOfCode2026._03;
 using AdventOfCode2026._04;
 using AdventOfCode2026._05;
+using AdventOfCode2026._08;
 
 // Day 1
 // Console.WriteLine($"December 1 - Part 1: {December1_PartOne.Calculate()}");
@@ -21,5 +22,9 @@ using AdventOfCode2026._05;
 // Console.WriteLine($"December 4 - Part 2: {December4_PartTwo.CalculateNumberOfInstructions()}");
 
 // Day 5
-Console.WriteLine($"December 5 - Part 1: {December5_PartOne.CalculateSumOfInstructions()}");
-// Console.WriteLine($"December 5 - Part 2: {December5_PartTwo.Calculate()}");
+// Console.WriteLine($"December 5 - Part 1: {December5_PartOne.CalculateSumOfInstructions()}");
+
+
+
+// Day 8
+Console.WriteLine($"December 8 - Part 1: {December8_PartOne.SolvePassword()}");
